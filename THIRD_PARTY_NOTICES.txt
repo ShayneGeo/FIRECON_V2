@@ -1,0 +1,18 @@
+Bundled frontend libraries
+Leaflet 1.9.4 and Leaflet.draw 1.0.4: notices in docs/vendor.
+geotiff 2.1.4-beta.0 | MIT
+proj4 2.15.0 | MIT
+@petamoriken/float16 3.9.3 | MIT
+lerc 3.0.0 | Apache-2.0
+pako 2.2.0 | (MIT AND Zlib)
+parse-headers 2.0.6 | MIT
+quick-lru 6.1.2 | MIT
+web-worker 1.5.0 | Apache-2.0
+xml-utils 1.10.2 | CC0-1.0
+zstddec 0.2.0 | MIT AND BSD-3-Clause
+mgrs 1.0.0 | MIT
+wkt-parser 1.9.0 | MIT
+Available dependency notices are in docs/vendor/licenses. Public basemaps retain map attribution.
+
+V2 bundles Turf.js 7.5.1 under MIT (docs/vendor/turf/LICENSE);
+dependency notices are included in docs/vendor/turf/DEPENDENCY_NOTICES.txt.
